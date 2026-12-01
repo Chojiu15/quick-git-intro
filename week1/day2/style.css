@@ -1,0 +1,35 @@
+body { font-family: sans-serif; padding: 20px; }
+    h3 { margin: 24px 0 8px; }
+
+    .container {
+      display: flex;
+      gap: 8px;
+      width: 320px;
+      padding: 8px;
+      border: 2px dashed #555;
+    }
+
+    .item {
+      width: 90px;
+      padding: 12px 0;
+      background: steelblue;
+      color: white;
+      text-align: center;
+    }
+
+    /* display */
+    .inline { display: inline-flex; width: auto; }
+
+    /* flex-direction */
+    .row            { flex-direction: row; }
+    .row-reverse    { flex-direction: row-reverse; }
+    .column         { flex-direction: column; }
+    .column-reverse { flex-direction: column-reverse; }
+
+    /* flex-wrap */
+    .nowrap       { flex-wrap: nowrap; }
+    .wrap         { flex-wrap: wrap; }
+    .wrap-reverse { flex-wrap: wrap-reverse; }
+
+    /* flex-flow: direction + wrap */
+    .flow { flex-flow: row wrap-reverse; }
